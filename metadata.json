@@ -1,0 +1,6 @@
+{
+  "name": "Instagram Clone & Customizer",
+  "description": "Pixel-perfect local Instagram app replica with a full customization dashboard for profile, posts, stories, direct messages, and notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
